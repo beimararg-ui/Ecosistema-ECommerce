@@ -1,0 +1,110 @@
+@HostAddress = http://localhost:5042
+
+### ============================================================================
+### SERVICIO 1: Catálogo Inteligente y Filtrado Dinámico (GET /api/productos/buscar)
+### ============================================================================
+
+### 1.1 Listar todo el catálogo ordenado alfabéticamente
+GET {{HostAddress}}/api/productos/buscar
+Accept: application/json
+
+### 1.2 Filtros combinados: Periféricos (categoriaId=2), precio <= 100 y solo disponibles
+GET {{HostAddress}}/api/productos/buscar?categoriaId=2&precioMax=100&soloDisponibles=true
+Accept: application/json
+
+### 1.3 Búsqueda por término (insensible a mayúsculas con ILike) y solo disponibles
+GET {{HostAddress}}/api/productos/buscar?termino=laptop&soloDisponibles=true
+Accept: application/json
+
+### 1.4 Caso límite: precioMax negativo (debe retornar 400 BadRequest)
+GET {{HostAddress}}/api/productos/buscar?precioMax=-10
+Accept: application/json
+
+
+### ============================================================================
+### SERVICIO 2: Checkout Transaccional de Pedidos (POST /api/pedidos)
+### ============================================================================
+
+### 2.1 Pedido exitoso #1 (201 Created)
+POST {{HostAddress}}/api/pedidos
+Content-Type: application/json
+
+{
+  "clienteNombre": "Carlos Mendoza",
+  "clienteEmail": "carlos@ejemplo.com",
+  "items": [
+    { "productoId": 4, "cantidad": 2 },
+    { "productoId": 5, "cantidad": 1 }
+  ]
+}
+
+### 2.2 Pedido exitoso #2 (201 Created)
+POST {{HostAddress}}/api/pedidos
+Content-Type: application/json
+
+{
+  "clienteNombre": "Lucía Rojas",
+  "clienteEmail": "lucia@ejemplo.com",
+  "items": [
+    { "productoId": 4, "cantidad": 3 },
+    { "productoId": 12, "cantidad": 2 }
+  ]
+}
+
+### 2.3 Pedido exitoso #3 (201 Created)
+POST {{HostAddress}}/api/pedidos
+Content-Type: application/json
+
+{
+  "clienteNombre": "Mateo Paredes",
+  "clienteEmail": "mateo@ejemplo.com",
+  "items": [
+    { "productoId": 1, "cantidad": 1 },
+    { "productoId": 7, "cantidad": 2 }
+  ]
+}
+
+### 2.4 Error por stock insuficiente (debe retornar 409 Conflict y hacer rollback)
+POST {{HostAddress}}/api/pedidos
+Content-Type: application/json
+
+{
+  "clienteNombre": "Ana Prueba",
+  "clienteEmail": "ana@ejemplo.com",
+  "items": [
+    { "productoId": 11, "cantidad": 10 }
+  ]
+}
+
+### 2.5 Error por producto inexistente (debe retornar 404 NotFound)
+POST {{HostAddress}}/api/pedidos
+Content-Type: application/json
+
+{
+  "clienteNombre": "Ana Prueba",
+  "clienteEmail": "ana@ejemplo.com",
+  "items": [
+    { "productoId": 999, "cantidad": 1 }
+  ]
+}
+
+### 2.6 Error de validación ModelState (email inválido -> 400 BadRequest)
+POST {{HostAddress}}/api/pedidos
+Content-Type: application/json
+
+{
+  "clienteNombre": "Ana Prueba",
+  "clienteEmail": "correo-invalido",
+  "items": [
+    { "productoId": 4, "cantidad": 1 }
+  ]
+}
+
+
+### ============================================================================
+### SERVICIO 3: Analítica de Ventas e Inventario Crítico (GET /api/reportes/resumen-ecommerce)
+### ============================================================================
+
+### 3.1 Resumen BI: Ingresos totales, total pedidos, Top 3 productos y alertas de stock <= 5
+GET {{HostAddress}}/api/reportes/resumen-ecommerce
+Accept: application/json

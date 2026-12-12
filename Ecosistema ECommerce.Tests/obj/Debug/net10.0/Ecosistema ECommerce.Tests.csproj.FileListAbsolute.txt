@@ -1,0 +1,157 @@
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/.msCoverageSourceRootsMapping_Ecosistema ECommerce.Tests
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/CoverletSourceRootsMapping_Ecosistema ECommerce.Tests
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/xunit.abstractions.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce.deps.json
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce.runtimeconfig.json
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/Microsoft.Build.Locator.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/Microsoft.IO.Redist.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/Newtonsoft.Json.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/System.Buffers.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/System.Collections.Immutable.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/System.CommandLine.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/System.Memory.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/System.Numerics.Vectors.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/System.Runtime.CompilerServices.Unsafe.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/System.Threading.Tasks.Extensions.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/cs/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/de/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/es/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/fr/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/it/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/ja/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/ko/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/pl/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/pt-BR/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/ru/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/tr/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/zh-Hans/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-net472/zh-Hant/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/Microsoft.Build.Locator.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/Newtonsoft.Json.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/System.Collections.Immutable.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/System.CommandLine.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/cs/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/de/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/es/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/fr/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/it/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/ja/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/ko/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/pl/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/pt-BR/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/ru/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/tr/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/zh-Hans/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/BuildHost-netcore/zh-Hant/System.CommandLine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/appsettings.Development.json
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/appsettings.json
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce.staticwebassets.runtime.json
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce.staticwebassets.endpoints.json
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/xunit.runner.visualstudio.testadapter.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce.Tests.deps.json
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce.Tests.runtimeconfig.json
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce.Tests.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce.Tests.pdb
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.VisualStudio.CodeCoverage.Shim.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.TestPlatform.CoreUtilities.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.TestPlatform.PlatformAbstractions.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.TestPlatform.CommunicationUtilities.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.TestPlatform.CrossPlatEngine.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.TestPlatform.Utilities.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Microsoft.VisualStudio.TestPlatform.Common.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/testhost.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Npgsql.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/xunit.assert.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/xunit.core.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/xunit.execution.dotnet.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/cs/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/cs/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/de/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/de/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/es/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/es/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/fr/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/fr/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/it/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/it/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ja/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ja/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ko/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ko/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/pl/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/pl/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/pt-BR/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/pt-BR/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ru/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ru/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/tr/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/tr/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/zh-Hans/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/zh-Hans/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/zh-Hant/Microsoft.TestPlatform.CoreUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/zh-Hant/Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/cs/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/cs/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/cs/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/de/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/de/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/de/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/es/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/es/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/es/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/fr/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/fr/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/fr/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/it/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/it/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/it/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ja/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ja/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ja/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ko/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ko/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ko/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/pl/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/pl/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/pl/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/pt-BR/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/pt-BR/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/pt-BR/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ru/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ru/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/ru/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/tr/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/tr/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/tr/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/zh-Hans/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/zh-Hans/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/zh-Hans/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/zh-Hant/Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/zh-Hant/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/zh-Hant/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/bin/Debug/net10.0/Ecosistema ECommerce.pdb
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/Ecosistema ECommerce.Tests.csproj.AssemblyReference.cache
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/Ecosistema ECommerce.Tests.GeneratedMSBuildEditorConfig.editorconfig
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/Ecosistema ECommerce.Tests.AssemblyInfoInputs.cache
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/Ecosistema ECommerce.Tests.AssemblyInfo.cs
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/Ecosistema ECommerce.Tests.csproj.CoreCompileInputs.cache
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/Ecosiste.0A92395C.Up2Date
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/Ecosistema ECommerce.Tests.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/refint/Ecosistema ECommerce.Tests.dll
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/Ecosistema ECommerce.Tests.pdb
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/Ecosistema ECommerce.Tests.genruntimeconfig.cache
+/Users/beimareliamfloresquispia/RiderProjects/PROGRAMACION WEB 1/Ecosistema ECommerce/Ecosistema ECommerce.Tests/obj/Debug/net10.0/ref/Ecosistema ECommerce.Tests.dll
